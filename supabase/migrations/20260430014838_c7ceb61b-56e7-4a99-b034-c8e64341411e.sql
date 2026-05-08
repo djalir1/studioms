@@ -1,0 +1,1 @@
+ALTER TABLE public.external_jobs ADD COLUMN service_name TEXT;
